@@ -1,0 +1,1 @@
+logo.png, ketua.jpg, wakil.jpg, sekretaris.jpg, bendahara.jpg
